@@ -36,7 +36,6 @@ export default function DashboardPage({
         <div className="panel">
           <div className="panel-header">
             <h3>Expense Breakdown by Category</h3>
-            <span>GROUP BY category_name</span>
           </div>
           <ExpensePieChart data={expenseByCategory} />
         </div>
@@ -44,7 +43,6 @@ export default function DashboardPage({
         <div className="panel">
           <div className="panel-header">
             <h3>Monthly Income vs Expense</h3>
-            <span>Aggregated by month</span>
           </div>
           <MonthlyBarChart data={monthlyData} />
         </div>

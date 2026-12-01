@@ -32,10 +32,12 @@ export default function Sidebar({ activePage, onNavigate, currentUser, onSignOut
       </nav>
 
       <div className="sidebar-footer">
-        <div className="sidebar-user-name">
-          {currentUser?.name || 'User'}
+        <div>
+          <div className="sidebar-user-name">
+            {currentUser?.name || 'User'}
+          </div>
+          <div>{currentUser?.email || ''}</div>
         </div>
-        <div>{currentUser?.email || ''}</div>
         <button
           type="button"
           className="btn btn-secondary btn-logout"

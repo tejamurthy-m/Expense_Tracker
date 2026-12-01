@@ -57,8 +57,7 @@ export default function AnalyticsPage({ transactions }) {
 
       <div className="panel">
         <div className="panel-header">
-          <h3>Category-Wise Aggregation</h3>
-          <span>Demonstrates SQL GROUP BY, SUM, COUNT</span>
+          <h3>Category-Wise Summary</h3>
         </div>
         {categoryTotals.length === 0 ? (
           <div className="empty-state">No data to aggregate yet.</div>

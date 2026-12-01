@@ -21,7 +21,6 @@ export default function TransactionsPage({
       <div className="panel">
         <div className="panel-header">
           <h3>Filter Transactions</h3>
-          <span>PostgreSQL WHERE + ORDER BY</span>
         </div>
 
         <div className="filters-bar">
