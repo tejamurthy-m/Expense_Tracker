@@ -76,9 +76,13 @@ export default function LoginPage() {
           <div className="brand-icon">₹</div>
           <div>
             <h1>ExpenseTracker</h1>
-            <p>Personal Finance &amp; DBMS Project</p>
+            <p>Personal Finance &amp; Analytics</p>
           </div>
         </div>
+
+        <p className="auth-intro">
+          Track your daily income and expenses, organize transactions by category, and view monthly analytics.
+        </p>
 
         <div className="auth-tabs" role="tablist">
           <button
@@ -158,6 +162,20 @@ export default function LoginPage() {
                 ? 'Sign In to Dashboard'
                 : 'Create Personal Account'}
           </button>
+
+          {mode === 'signin' && (
+            <button
+              type="button"
+              className="btn btn-secondary auth-submit"
+              onClick={() => {
+                setEmail('demo@college.edu');
+                setPassword('demo1234');
+                setError('');
+              }}
+            >
+              Use Demo Account (demo@college.edu)
+            </button>
+          )}
         </form>
 
         <p className="auth-footnote">
