@@ -44,6 +44,7 @@ export default function LoginPage() {
           password,
           options: {
             data: { name: name.trim() },
+            emailRedirectTo: window.location.origin,
           },
         });
         if (signUpError) throw signUpError;
